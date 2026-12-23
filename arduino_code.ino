@@ -27,8 +27,8 @@ void loop() {
 
   
  Serial.print("Water Level: ");
-  Serial.print(waterLevel);
-    Serial.println("0%");
+  Serial.print(waterLevel * 10);
+    Serial.println("%");
     
   int mq7Value = analogRead(mq7Pin);
   Serial.println(mq7Value);

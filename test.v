@@ -28,7 +28,7 @@ begin
         4'b0111: leds = 7'b0001111; // 7
         4'b1000: leds = 7'b0000000; // 8
         4'b1001: leds = 7'b0000100; // 9
-        default: leds = 7'b0000001; // display 0
+        default: leds = 7'b1111110; // not a digit: show a dash
 	endcase
 	case(mq7in)
 		4'b0000: leds2 = 7'b0000001; // 0
@@ -41,7 +41,7 @@ begin
         4'b0111: leds2 = 7'b0001111; // 7
         4'b1000: leds2 = 7'b0000000; // 8
         4'b1001: leds2 = 7'b0000100; // 9
-        default: leds2 = 7'b0000001; // display 0
+        default: leds2 = 7'b1111110; // not a digit: show a dash
 	endcase
 end 
 
