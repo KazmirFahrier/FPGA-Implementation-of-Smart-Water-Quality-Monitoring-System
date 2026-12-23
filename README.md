@@ -72,11 +72,11 @@ iverilog -o tb test_tb.v test.v
 vvp tb
 ```
 
-It ends with `2560 checks, 0 errors: PASS`.
+It prints `2560 checks, 0 errors: PASS`.
 
 ## Known Limits
 
-- The nine wires change one after another, a few microseconds apart, so the display and the water LED can pass through a wrong value for a moment.
+- The nine wires change one after another, a few microseconds apart, so the displays, the water LED and the CO LED can pass through a wrong value for a moment.
 - Each decision uses a single reading, so an LED can flicker when a value sits near its threshold.
 - A disconnected sensor is not detected and can look like a normal reading.
 - The pin assignments for the FPGA board are not included.
